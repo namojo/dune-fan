@@ -8,7 +8,7 @@ const Q=new URLSearchParams(location.search),bgs=$$('.bgs button'),ids=bgs.map(b
 const one=(v,l,d)=>l.includes(v)?v:d;
 const pc=k=>{const v=parseFloat(Q.get(k));return v>=0&&v<=100?v:null};
 const S={bg:one(Q.get('bg'),ids,ids[0]),t:tr(Q.get('t')??LINES[0]).slice(0,140),by:(Q.get('by')||'').slice(0,24),ra:one(Q.get('ra'),['1','9','16'],'1'),st:one(Q.get('st'),['s','g','v'],'s'),ps:one(Q.get('ps'),['t','c','b'],'b'),to:one(Q.get('to'),['o','d','m'],'o'),x:pc('x'),y:pc('y')};
-if(Q.has('ra')||Q.has('by'))$('.got').hidden=false;
+if((Q.has('ra')||Q.has('by'))&&!document.referrer.startsWith(location.origin+'/'))$('.got').hidden=false;
 tx.value=S.t;by.value=S.by;
 const im={};const load=id=>im[id]??=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=stu.dataset.base+id+'.webp'});
 const DIM={1:[1080,1080],9:[1080,1920],16:[1920,1080]};
