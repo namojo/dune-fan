@@ -5,6 +5,8 @@ A non-commercial, bilingual fan page for Denis Villeneuve's Dune trilogy.
 
 https://namojo.github.io/dune-fan/
 
-- 풍경 그림은 모두 이 페이지를 위해 새로 만들었습니다. Every landscape is original artwork made for this page.
-- 영화 장면은 워너 브러더스의 공식 유튜브 예고편으로만 재생합니다. Film scenes play only through Warner Bros.' official YouTube trailers.
+- 영화 스틸컷 © Warner Bros. Pictures, Legendary Pictures. ‘듄: 프로퍼시’ 스틸컷 © HBO. 작품을 소개하려고 공식 홍보용 이미지를 출처와 함께 작은 크기로 실었습니다. Film stills belong to their owners and are official publicity images, shown small and credited to discuss the films.
+- 영화에 없는 네 시대만 생성한 그림이며 따로 표시했습니다. Four eras that were never filmed use generated pictures and are labelled.
+- 권리자께서 삭제를 원하시면 Issues에 남겨 주세요. Rights holders: open an issue and the image will be taken down.
+- 예고편은 워너 브러더스의 공식 유튜브 예고편에서 재생합니다. Trailers play from Warner Bros.' official YouTube trailers.
 - 워너 브러더스, 레전더리, HBO, 허버트 재단과 관계가 없습니다. Not affiliated with Warner Bros., Legendary, HBO or the Herbert estate.
